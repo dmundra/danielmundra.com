@@ -11,3 +11,4 @@ ignorePatterns:
   - pattern: "^https://www.congress.gov/.*"
   - pattern: "^https://creativecommons.org/.*"
   - pattern: "^https://globalnetplatform.org/.*"
+  - pattern: "^https://civicactions.com/.*"
