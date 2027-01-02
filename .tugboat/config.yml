@@ -19,7 +19,7 @@ services:
 
         # Check for updates to apt-get, and then use it to install Ruby
         - apt-get update
-        - apt-get install ruby ruby-dev
+        - apt-get install libssl-dev ruby ruby-dev
 
         # Install Jekyll
         - gem install jekyll bundler
